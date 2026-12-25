@@ -1,0 +1,1 @@
+const{dataset:n}=document.documentElement,a=n.base||"/",o=new URL(a,location.href),r=o.pathname,s=t=>new URL(t,o);function c(t){if(n.portable===void 0)return a+t;const e=s(t);return e.pathname.endsWith("/")&&(e.pathname+="index.html"),e.href}export{r as a,c as p,s};
